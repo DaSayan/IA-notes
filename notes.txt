@@ -1,0 +1,21 @@
+
+
+Garder les prompts
+Utiliser un agent cher que quand on en a besoin ou gros bug
+Savoir switcher d'agent en fonction du besoin
+
+Commandes copilot utiles : 
+- Fleet : une flotte !
+- Session : on parallélise
+- --resume : ce que tu as fait
+- Plan : Faire un plan
+
+MCP : protocole unifie de com avec l’exterieur
+https://cloud.google.com/discover/what-is-model-context-protocol?hl=frn
+
+RAG : acces aux donnees necessaire
+https://cloud.google.com/use-cases/retrieval-augmented-generation?hl=fr
+
+Se poser la question quand agent ia car non deterministe
+- Gros volume de données : ok
+- Données critiques : non
